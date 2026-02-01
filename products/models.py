@@ -5,3 +5,5 @@ class Product(models.Model):
     price = models.IntegerField()
     is_available = models.BooleanField(default=False)
     data = models.DateField(auto_now_add=True)
+
+
